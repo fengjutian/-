@@ -1,0 +1,7 @@
+{
+  "name": "Gem & Gold Christmas Nebula",
+  "description": "A high-end 3D experience using hand gestures to control thousands of glowing gem-like particles, transforming them into a Christmas tree or a cosmic nebula.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
